@@ -1,6 +1,6 @@
 # Fullleon — Cleanroom ESD Clothing & Food Factory Workwear Manufacturer
 
-**Shanghai Fullleon Industrial Co., Ltd.** is an ISO 9001:2015 factory-direct manufacturer in Tongcheng, Anhui, China (foreign-trade office in Shanghai), supplying:
+**Shanghai Fullleon Industrial Co., Ltd.** is an ISO 9001:2015 factory-direct manufacturer in Tongcheng, Anhui, China. Inquiries are answered within 10 minutes during Beijing time 9:00-18:00; outside those hours, by 9:00 next morning. (foreign-trade office in Shanghai), supplying:
 
 - **Cleanroom & ESD garments** — coveralls, hooded jacket-and-pants sets, smock coats, ESD shoes and consumables (99% polyester / 1% conductive fiber, surface resistance 10^6–10^9 Ω)
 - **Food factory workwear & disposable consumables** — uniforms, bouffant caps, masks, gloves, aprons, shoe covers
@@ -26,4 +26,4 @@
 ## Contact
 
 Cindy Zhan · cindy@foodfullleon.com · WhatsApp +86 139 6653 3961
-Factory: Tongcheng Economic and Technological Development Zone Innovation and Entrepreneurship Park, Area A, Building 6, Tongcheng 231400, Anhui, China
+Factory: Tongcheng Economic and Technological Development Zone Innovation and Entrepreneurship Park, Area A, Building 6, Tongcheng 231400, Anhui, China. Inquiries are answered within 10 minutes during Beijing time 9:00-18:00; outside those hours, by 9:00 next morning.
